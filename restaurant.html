@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FEEDY - Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo" onclick="goHome()">🍴 FEEDY</div>
+    <button>FOODS CATEGORY</button>
+    <button>LOCATION</button>
+    <button>CONTACT</button>
+    <button>TOP-UP</button>
+    <button class="account-btn">ACCOUNT</button>
+  </header>
+
+  <main class="restaurant-container">
+    <div class="main-images">
+      <div class="main-photo">
+        <img src="https://i.ibb.co/3yQPkFC/steak-banner.jpg" alt="Main Dish">
+        <button class="order-btn" onclick="orderFood()">Click To Order</button>
+      </div>
+      <div class="side-photos">
+        <img src="https://i.ibb.co/T1T6H5z/chicken.jpg" alt="Chicken Dish">
+        <img src="https://i.ibb.co/3Yb9pFm/shrimp.jpg" alt="Shrimp Dish">
+        <img src="https://i.ibb.co/6vX3zVN/lamb.jpg" alt="Lamb Dish">
+      </div>
+    </div>
+
+    <div class="info-section">
+      <div class="info-card">
+        <h3>LEXI - Resto N Bento</h3>
+        <p>We serve only deluxe quality of food that you deserve. Just order it from your home, and we will deliver it.</p>
+      </div>
+
+      <div class="info-card">
+        <h3>Food Chart</h3>
+        <ol>
+          <li>...</li>
+          <li>...</li>
+          <li>...</li>
+        </ol>
+        <button onclick="addToCart()">Buy</button>
+      </div>
+
+      <div class="info-card">
+        <h3>Price List</h3>
+        <ul>
+          <li>Beef Bulgogi Rp 475.000</li>
+          <li>Ribeyes Steak Rp 765.000</li>
+          <li>Thousand Shrimp Rp 635.000</li>
+          <li>Mushroom N Chick Rp 320.000</li>
+        </ul>
+      </div>
+    </div>
+
+    <button class="back-btn" onclick="goHome()">← Back to Home</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
